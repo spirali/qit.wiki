@@ -19,7 +19,7 @@
     * Filter
     * flatMap
     * reduce
- * System generations (Axioms + Rules)
+ * System generators (Axioms + Rules)
  * Examples:
    * Rubik dice
    * MU https://en.wikipedia.org/wiki/MU_puzzle
