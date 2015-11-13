@@ -4,8 +4,8 @@
 
 (unordered)
 
- * Transferring data from C++ to Qit (action .collect())
- * Test refactoring (needs previous point)
+ * <del>Transferring data from C++ to Qit (action .collect())</del> DONE
+ * <del>Test refactoring (needs previous point)</del> DONE
  * Function definition in files
  * New types
    * Mapping
