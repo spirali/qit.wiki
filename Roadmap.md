@@ -11,7 +11,7 @@
    * Mapping
    * Algebraic type
       * Generator for algebraic types
-   * Sequence
+   * <del>Sequence</del> DONE
    * Powerset
    * Enum
  * Derived type - singleton
