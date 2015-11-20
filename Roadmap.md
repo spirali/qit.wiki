@@ -15,7 +15,7 @@
    * <del>Sequence</del> DONE
    * Powerset
    * Enum
- * Derived type - singleton
+ * <del>values</del> DONE
  * Transformations
     * Filter
     * flatMap
