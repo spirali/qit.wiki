@@ -26,6 +26,7 @@
    * MU https://en.wikipedia.org/wiki/MU_puzzle
    * Equivalence level for pushdown systems (yeah!)
    * Grammers (??)
+   * Parity games
  * Type checking: Throw an error for following situations:
 
 ```python
