@@ -40,5 +40,8 @@
 ```
 
 ## v0.2
+ * Stabilize and document Python API
 
+## v0.3
  * Shared memory paralelization
+
