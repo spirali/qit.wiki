@@ -41,6 +41,8 @@
 
 ## v0.2
  * Stabilize and document Python API
+ * Command line interface
+ * Automatic C++ compiler detection
 
 ## v0.3
  * Shared memory paralelization
