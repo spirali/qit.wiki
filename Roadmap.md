@@ -6,7 +6,8 @@
 
  * <del>Transferring data from C++ to Qit (action .collect())</del> DONE
  * <del>Test refactoring (needs previous point)</del> DONE
- * Function definition in files
+ * <del>Function definition in files</del> DONE
+ * Iterator in iterators
  * Generator from function
  * New types
    * Mapping
@@ -20,13 +21,19 @@
     * Filter
     * flatMap
     * reduce
- * System generators (Axioms + Rules)
+ * <del>System generators (Axioms + Rules)</del> DONE
  * Examples:
    * Rubik dice
    * MU https://en.wikipedia.org/wiki/MU_puzzle
    * Equivalence level for pushdown systems (yeah!)
    * Grammers (??)
    * Parity games
+
+## v0.2
+ * Stabilize and document Python API
+ * Richer "System" interface
+ * Command line interface
+ * Automatic C++ compiler detection
  * Type checking: Throw an error for following situations:
 
 ```python
@@ -36,14 +43,8 @@
 
     f = Function.takes(p).returns(Int())
     Range(10).map(f)
-    # Error: Incomatible types
+    # Error: Incompatible types
 ```
 
-## v0.2
- * Stabilize and document Python API
- * Command line interface
- * Automatic C++ compiler detection
-
 ## v0.3
- * Shared memory paralelization
-
+ * Shared memory parallel run
