@@ -10,6 +10,7 @@
  * Range(from, to, step)
  * Iterator in iterators
  * Generator from function
+ * Context for extern functions
  * New types
    * Mapping
    * Algebraic type
@@ -35,6 +36,7 @@
 
 ## v0.2
  * Stabilize and document Python API
+ * Error handling
  * Richer "System" interface
  * Command line interface
  * Automatic C++ compiler detection
