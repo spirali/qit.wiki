@@ -7,6 +7,7 @@
  * <del>Transferring data from C++ to Qit (action .collect())</del> DONE
  * <del>Test refactoring (needs previous point)</del> DONE
  * <del>Function definition in files</del> DONE
+ * Range(from, to, step)
  * Iterator in iterators
  * Generator from function
  * New types
