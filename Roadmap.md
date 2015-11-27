@@ -21,6 +21,9 @@
     * Filter
     * flatMap
     * reduce
+    * drop
+    * takeWhile
+    * dropWhile
  * <del>System generators (Axioms + Rules)</del> DONE
  * Examples:
    * Rubik dice
