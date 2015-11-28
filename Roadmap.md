@@ -42,7 +42,7 @@
  * Command line interface
  * Automatic C++ compiler detection
  * Type checking: Throw an error for following situations:
- * Readable __repr__ for types
+ * Readable repr() for types
 
 ```python
     p = Product("p")
