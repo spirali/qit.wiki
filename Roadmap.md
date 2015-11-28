@@ -8,6 +8,7 @@
  * <del>Test refactoring (needs previous point)</del> DONE
  * <del>Function definition in files</del> DONE
  * Range(from, to, step)
+ * Replace rand()%x with std::uniform_int_distribution
  * Iterator in iterators
  * Generator from function
  * Context for extern functions
