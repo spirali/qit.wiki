@@ -7,10 +7,10 @@
  * <del>Transferring data from C++ to Qit (action .collect())</del> DONE
  * <del>Test refactoring (needs previous point)</del> DONE
  * <del>Function definition in files</del> DONE
- * Range(from, to, step)
+ * <del>Range(from, to, step)</del> DONE
  * Replace rand()%x with std::uniform_int_distribution
- * Iterator in iterators
- * Generator from function
+ * <del>Iterator in iterators</del> DONE
+ * <del>Generator from function</del> DONE
  * Context for extern functions
  * qint - unified integer type
  * New types
@@ -22,7 +22,7 @@
    * Enum
  * <del>values</del> DONE
  * Transformations
-    * Filter
+    * <del>filter</del> DONE
     * flatMap
     * reduce
     * drop
