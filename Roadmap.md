@@ -12,6 +12,7 @@
  * Iterator in iterators
  * Generator from function
  * Context for extern functions
+ * qint - unified integer type
  * New types
    * Mapping
    * Algebraic type
