@@ -57,3 +57,5 @@
 
 ## v0.3
  * Shared memory parallel run
+ * Migrate .travis.yml from legacy infrastructure
+ * Test more compilers than just g++-4.9 in Travis CL
