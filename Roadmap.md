@@ -13,18 +13,23 @@
  * <del>Generator from function</del> DONE
  * Context for extern functions
  * qint - unified integer type
+ * iterate(show_progress=True)
  * New types
    * Mapping
-   * Algebraic type
+      * <del>Iterator</del> DONE
+      * Generator
+      * Size
+   * IMapping
+   * <del>Algebraic type</del> DONE
       * Generator for algebraic types
    * <del>Sequence</del> DONE
    * Powerset
-   * Enum
+   * <del>Enum</del> DONE
  * <del>values</del> DONE
  * Transformations
     * <del>filter</del> DONE
     * flatMap
-    * reduce
+    * <del>reduce</del> DONE
     * drop
     * takeWhile
     * dropWhile
